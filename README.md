@@ -1,5 +1,5 @@
-# fh-mbaas-service
-[![Dependency Status](https://img.shields.io/david/feedhenry-templates/fh-mbaas-service.svg?style=flat-square)](https://david-dm.org/feedhenry-templates/fh-mbaas-service)
+# Criticalcare
+[![Dependency Status](https://img.shields.io/david/feedhenry-templates/Criticalcare.svg?style=flat-square)](https://david-dm.org/feedhenry-templates/Criticalcare)
 
 Feedhenry service to support deployed Apps in an MBaaS e.g. OpenShift
 
